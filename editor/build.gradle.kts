@@ -25,7 +25,13 @@ kotlin {
     }
 
     wasmJs {
-        browser()
+        browser {
+            testTask {
+                useKarma {
+                    useSafari()
+                }
+            }
+        }
     }
 
     listOf(
